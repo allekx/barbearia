@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Elite Corte — cortes clássicos, barba e estilo. Agende seu horário.">
+  <title>Elite Corte | Barbearia Moderna</title>
+  <!-- Fontes: display vintage + sans legível -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho fixo com navegação e CTA -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="logo" aria-label="Elite Corte — página inicial">
+        <span class="logo-mark" aria-hidden="true">✂</span>
+        <span class="logo-text">Elite <strong>Corte</strong></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Abrir ou fechar menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="menuPrincipal" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#topo">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a href="#contato" class="btn btn-primary btn-nav">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero: impacto visual + CTA -->
+    <section class="hero" aria-labelledby="heroTitulo">
+      <div class="hero-bg" role="img" aria-label="Ambiente de barbearia com cadeiras de couro e espelhos"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-tag reveal" data-reveal>Desde 2014 em São Paulo</p>
+        <h1 id="heroTitulo" class="hero-title reveal" data-reveal>Seu estilo começa aqui</h1>
+        <p class="hero-lead reveal" data-reveal>
+          Corte, barba e atitude no mesmo lugar. Profissionais dedicados e ambiente que você merece.
+        </p>
+        <div class="hero-actions reveal" data-reveal>
+          <a href="#contato" class="btn btn-primary btn-lg">Agendar horário</a>
+          <a href="#servicos" class="btn btn-ghost btn-lg">Ver serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre: institucional + MVV -->
+    <section class="section sobre" id="sobre" aria-labelledby="sobreTitulo">
+      <div class="container">
+        <div class="sobre-grid">
+          <div class="sobre-text reveal" data-reveal>
+            <span class="section-label">Sobre nós</span>
+            <h2 id="sobreTitulo" class="section-title">A arte do corte clássico com toque contemporâneo</h2>
+            <p>
+              A <strong>Elite Corte</strong> nasceu da paixão por barbearia de verdade: navalha afiada,
+              conversa boa e resultado impecável. Nosso espaço une estética vintage à praticidade do dia a dia.
+            </p>
+            <p>
+              Atendemos quem busca mais que um corte — busca ritual, confiança e um visual que conta sua história.
+            </p>
+
+            <div class="mvv">
+              <article class="mvv-card">
+                <h3>Missão</h3>
+                <p>Elevar a autoestima com serviços de barbearia de excelência, em ambiente acolhedor.</p>
+              </article>
+              <article class="mvv-card">
+                <h3>Visão</h3>
+                <p>Ser referência em estilo masculino e experiência premium na região.</p>
+              </article>
+              <article class="mvv-card">
+                <h3>Valores</h3>
+                <p>Respeito, higiene, pontualidade e evolução constante da técnica.</p>
+              </article>
+            </div>
+          </div>
+          <figure class="sobre-media reveal" data-reveal>
+            <img
+              src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80"
+              alt="Barbeiro aplicando corte com tesoura em cliente"
+              width="800"
+              height="1000"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços: cards com preço e hover -->
+    <section class="section servicos section--dark" id="servicos" aria-labelledby="servicosTitulo">
+      <div class="container">
+        <header class="section-head center reveal" data-reveal>
+          <span class="section-label">O que fazemos</span>
+          <h2 id="servicosTitulo" class="section-title">Serviços &amp; preços</h2>
+          <p class="section-desc">Pacotes e cortes sob medida. Valores sujeitos a alteração — consulte na recepção.</p>
+        </header>
+
+        <ul class="servicos-grid">
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4h12M8 4v16M16 4v16M6 20h12"/><path d="M9 8h6M9 12h6"/></svg>
+            </div>
+            <h3>Corte clássico</h3>
+            <p>Máquina, tesoura e acabamento com navalha. Inclui lavagem.</p>
+            <span class="servico-preco">R$ 65</span>
+          </li>
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M8 8c0-2 1.5-4 4-4s4 2 4 4v8H8V8z"/></svg>
+            </div>
+            <h3>Barba completa</h3>
+            <p>Desenho, toalha quente, espuma premium e finalização hidratante.</p>
+            <span class="servico-preco">R$ 55</span>
+          </li>
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3>Combo elite</h3>
+            <p>Corte + barba + sobrancelha. O pacote favorito dos nossos clientes.</p>
+            <span class="servico-preco">R$ 110</span>
+          </li>
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16M12 4v16"/><path d="M8 8l8 8M16 8l-8 8"/></svg>
+            </div>
+            <h3>Pigmentação / camuflagem</h3>
+            <p>Uniformização de falhas e brancos com produtos dermatologicamente testados.</p>
+            <span class="servico-preco">R$ 90</span>
+          </li>
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Tratamento capilar</h3>
+            <p>Hidratação profunda e detox do couro cabeludo antes ou após o corte.</p>
+            <span class="servico-preco">R$ 45</span>
+          </li>
+          <li class="servico-card reveal" data-reveal>
+            <div class="servico-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Corte infantil</h3>
+            <p>Até 12 anos, com paciência e estilo na medida certa.</p>
+            <span class="servico-preco">R$ 50</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Galeria: grid com zoom/overlay -->
+    <section class="section galeria" id="galeria" aria-labelledby="galeriaTitulo">
+      <div class="container">
+        <header class="section-head center reveal" data-reveal>
+          <span class="section-label">Portfólio</span>
+          <h2 id="galeriaTitulo" class="section-title">Galeria</h2>
+          <p class="section-desc">Alguns momentos e resultados do nosso dia a dia.</p>
+        </header>
+
+        <div class="galeria-grid">
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: ambiente da barbearia">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f4?auto=format&fit=crop&w=600&q=80" alt="Interior da barbearia com poltronas pretas" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Ambiente</span>
+          </a>
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: corte degradê">
+            <img src="https://images.unsplash.com/photo-1622286342622-326d403b6a4b?auto=format&fit=crop&w=600&q=80" alt="Detalhe de corte degradê na lateral" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Degradê</span>
+          </a>
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: navalha e barba">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" alt="Barbeiro usando navalha na barba do cliente" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Barba</span>
+          </a>
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: ferramentas">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Tesouras e pentes organizados em suporte" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Ferramentas</span>
+          </a>
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: corte clássico">
+            <img src="https://images.unsplash.com/photo-1621607512214-68297480116e?auto=format&fit=crop&w=600&q=80" alt="Cliente com corte clássico lateral" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Clássico</span>
+          </a>
+          <a href="#" class="galeria-item reveal" data-reveal aria-label="Ver imagem: espelho e reflexo">
+            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Reflexo no espelho durante o atendimento" width="600" height="400" loading="lazy">
+            <span class="galeria-cap">Espelho</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos: carrossel -->
+    <section class="section depoimentos section--accent" id="depoimentos" aria-labelledby="depoTitulo">
+      <div class="container">
+        <header class="section-head center reveal" data-reveal>
+          <span class="section-label">Confiança</span>
+          <h2 id="depoTitulo" class="section-title">Depoimentos</h2>
+          <p class="section-desc">Quem passa por aqui costuma voltar. Veja o que dizem.</p>
+        </header>
+
+        <div class="carousel" data-carousel aria-roledescription="carrossel">
+          <button type="button" class="carousel-btn carousel-prev" aria-label="Depoimento anterior">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+
+          <div class="carousel-viewport" tabindex="0">
+            <ul class="carousel-track" id="carouselTrack">
+              <li class="carousel-slide">
+                <blockquote class="depo-card">
+                  <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                  <p>“Melhor barbearia que frequentei. O combo corte + barba vale cada centavo. Equipe pontual e espaço impecável.”</p>
+                  <footer>
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&q=80" alt="" width="56" height="56" class="depo-avatar" loading="lazy">
+                    <div>
+                      <cite>Ricardo Almeida</cite>
+                      <span>Arquiteto</span>
+                    </div>
+                  </footer>
+                </blockquote>
+              </li>
+              <li class="carousel-slide">
+                <blockquote class="depo-card">
+                  <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                  <p>“Atendimento premium sem ser piegas. Saio sempre com o degradê exatamente como peço.”</p>
+                  <footer>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="" width="56" height="56" class="depo-avatar" loading="lazy">
+                    <div>
+                      <cite>Felipe Nogueira</cite>
+                      <span>Engenheiro</span>
+                    </div>
+                  </footer>
+                </blockquote>
+              </li>
+              <li class="carousel-slide">
+                <blockquote class="depo-card">
+                  <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                  <p>“Levo meu filho no corte infantil e o pessoal tem uma paciência incrível. Virou programa de pai e filho.”</p>
+                  <footer>
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="" width="56" height="56" class="depo-avatar" loading="lazy">
+                    <div>
+                      <cite>Marcos Vieira</cite>
+                      <span>Empresário</span>
+                    </div>
+                  </footer>
+                </blockquote>
+              </li>
+              <li class="carousel-slide">
+                <blockquote class="depo-card">
+                  <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                  <p>“A barba com toalha quente é outro nível. Recomendo para quem quer ritual de verdade.”</p>
+                  <footer>
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=80" alt="" width="56" height="56" class="depo-avatar" loading="lazy">
+                    <div>
+                      <cite>André Costa</cite>
+                      <span>Designer</span>
+                    </div>
+                  </footer>
+                </blockquote>
+              </li>
+              <li class="carousel-slide">
+                <blockquote class="depo-card">
+                  <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                  <p>“Agendo pelo site e nunca tive problema de horário. Profissionalismo do início ao fim.”</p>
+                  <footer>
+                    <img src="https://images.unsplash.com/photo-1506794778200-cad84cf45f1d?auto=format&fit=crop&w=120&q=80" alt="" width="56" height="56" class="depo-avatar" loading="lazy">
+                    <div>
+                      <cite>Lucas Prado</cite>
+                      <span>Advogado</span>
+                    </div>
+                  </footer>
+                </blockquote>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" class="carousel-btn carousel-next" aria-label="Próximo depoimento">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Selecionar depoimento"></div>
+      </div>
+    </section>
+
+    <!-- Contato: formulário + dados -->
+    <section class="section contato" id="contato" aria-labelledby="contatoTitulo">
+      <div class="container contato-grid">
+        <div class="contato-info reveal" data-reveal>
+          <span class="section-label">Fale conosco</span>
+          <h2 id="contatoTitulo" class="section-title">Agende ou envie uma mensagem</h2>
+          <p>Responderemos em até 24 horas úteis. Para urgências, prefira o telefone ou WhatsApp.</p>
+
+          <address class="contato-address">
+            <p><strong>Endereço</strong><br>Rua Augusta, 1200 — Consolação, São Paulo — SP, 01304-001</p>
+            <p><strong>Telefone</strong><br><a href="tel:+5511999998888">(11) 99999-8888</a></p>
+            <p><strong>E-mail</strong><br><a href="mailto:contato@elitecorte.com.br">contato@elitecorte.com.br</a></p>
+            <p><strong>Horário</strong><br>Seg a sáb: 9h às 20h · Dom: fechado</p>
+          </address>
+        </div>
+
+        <form class="contato-form reveal" data-reveal id="formContato" novalidate>
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Seu nome completo">
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="seu@email.com">
+          </div>
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Serviço desejado, data preferida..."></textarea>
+          </div>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#topo" class="logo logo--footer">
+          <span class="logo-mark" aria-hidden="true">✂</span>
+          <span class="logo-text">Elite <strong>Corte</strong></span>
+        </a>
+        <p>Barbearia moderna com alma clássica. Estilo e tradição no mesmo lugar.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Links rápidos">
+        <h2 class="footer-heading">Links rápidos</h2>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <h2 class="footer-heading">Redes</h2>
+        <ul class="social-list">
+          <li><a href="#" aria-label="Instagram fictício Elite Corte">Instagram</a></li>
+          <li><a href="#" aria-label="Facebook fictício Elite Corte">Facebook</a></li>
+          <li><a href="#" aria-label="YouTube fictício Elite Corte">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="anoAtual"></span> Elite Corte Barbearia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
